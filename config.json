@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "last_updated": "2026-12-06 06:34:22",
+  "last_updated": "2026-12-07 07:03:46",
   "providers": [
     {
       "id": "pollinations",
@@ -24,7 +24,6 @@
         "~recursive/flint-latest:free",
         "recursive/flint-v1.1:free",
         "scaledown/toolcall:free",
-        "baidu/ernie-5.5-flash-preview:free",
         "liquid/lfm-3-1.7b:free",
         "particle-ai/particle-1:free",
         "nvidia/nemotron-3.5-super-vl:free",
@@ -67,6 +66,7 @@
         "qwen/qwen4-max",
         "google/gemini-4-hydrogen",
         "google/gemini-4-hydrogen:batch",
+        "baidu/ernie-5.5-flash-preview",
         "baidu/ernie-light-dt-1.0-intl",
         "google/gemini-4-carbon",
         "google/gemini-4-carbon:batch",
