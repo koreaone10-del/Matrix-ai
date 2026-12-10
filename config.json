@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "last_updated": "2026-12-09 10:24:20",
+  "last_updated": "2026-12-10 13:43:10",
   "providers": [
     {
       "id": "pollinations",
@@ -25,7 +25,6 @@
         "recursive/flint-v1.1:free",
         "scaledown/toolcall:free",
         "liquid/lfm-3-1.7b:free",
-        "particle-ai/particle-1:free",
         "nvidia/nemotron-3.5-super-vl:free",
         "nvidia/nemotron-3.5-lightning:free",
         "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -178,7 +177,6 @@
         "anthropic/claude-fable-5.1",
         "anthropic/claude-fable-5.1:batch",
         "ibm-granite/granite-4.2-8b",
-        "tencent/hy4-preview",
         "~z-ai/glm-flash-latest",
         "~z-ai/glm-flash-latest:tee",
         "qwen/qwen3.8-flash",
