@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "last_updated": "2026-12-13 12:25:14",
+  "last_updated": "2026-12-14 13:09:47",
   "providers": [
     {
       "id": "pollinations",
@@ -26,6 +26,8 @@
         "scaledown/toolcall:free",
         "liquid/lfm-3-1.7b:free",
         "nvidia/nemotron-3.5-super-vl:free",
+        "~z-ai/glm-latest:free",
+        "z-ai/glm-5.3:free",
         "nvidia/nemotron-3.5-lightning:free",
         "nvidia/nemotron-3-ultra-550b-a55b:free",
         "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -34,6 +36,7 @@
         "google/lyria-3-pro-preview",
         "google/lyria-3-clip-preview",
         "openrouter/free",
+        "deepseek/deepseek-v4.1-flash-1214",
         "openai/gpt-6.3-astra",
         "openai/gpt-6.3-astra:batch",
         "google/gemini-nano-banana-3",
