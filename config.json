@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "last_updated": "2026-12-15 18:57:48",
+  "last_updated": "2026-12-16 11:23:18",
   "providers": [
     {
       "id": "pollinations",
@@ -18,10 +18,10 @@
     },
     {
       "id": "openrouter",
-      "defaultModel": "scaledown/toolcall-fast:free",
+      "defaultModel": "google/lyria-4",
       "staticModels": [
+        "google/lyria-4",
         "scaledown/toolcall-fast:free",
-        "meta/muse-ember-1.1:free",
         "~recursive/flint-latest:free",
         "recursive/flint-v1.1:free",
         "scaledown/toolcall:free",
@@ -37,11 +37,14 @@
         "google/lyria-3-pro-preview",
         "google/lyria-3-clip-preview",
         "openrouter/free",
+        "juice/juice-1",
+        "qwen/qwen3.8-flash-next",
         "deepseek/deepseek-v4.1-flash-1214",
         "deepseek/deepseek-v4.1-flash-1214:batch",
         "openai/gpt-6.3-astra",
         "openai/gpt-6.3-astra:batch",
         "google/gemini-nano-banana-3",
+        "meta/muse-ember-1.1",
         "qwen/qwen4-35b-a3b",
         "qwen/qwen4-35b-a3b:tee",
         "minimax/minimax-m4",
