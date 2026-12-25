@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "last_updated": "2026-12-24 05:26:10",
+  "last_updated": "2026-12-25 05:09:45",
   "providers": [
     {
       "id": "pollinations",
@@ -241,7 +241,6 @@
         "~deepseek/deepseek-v4-flash-latest",
         "deepseek/deepseek-v4-flash-0731",
         "deepseek/deepseek-v4-flash-0731:batch",
-        "thinkingmachines/inkling-small",
         "thinkingmachines/inkling-small:batch",
         "qwen/qwen3.7-flash",
         "anthropic/claude-opus-5",
