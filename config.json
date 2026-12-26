@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "last_updated": "2026-12-25 05:09:45",
+  "last_updated": "2026-12-26 05:07:48",
   "providers": [
     {
       "id": "pollinations",
@@ -38,7 +38,9 @@
         "google/lyria-3-pro-preview",
         "google/lyria-3-clip-preview",
         "openrouter/free",
+        "moonshotai/kimi-k3.2-flash",
         "tencent/hy4.1-flash",
+        "tencent/hy4.1-flash:tee",
         "openai/gpt-6.2-cyber",
         "anthropic/claude-opus-5.6",
         "anthropic/claude-opus-5.6:batch",
