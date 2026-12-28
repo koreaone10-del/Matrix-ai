@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "last_updated": "2026-12-27 04:55:08",
+  "last_updated": "2026-12-28 05:24:04",
   "providers": [
     {
       "id": "pollinations",
@@ -49,6 +49,7 @@
         "subquadratic/subq-savant-1.5",
         "prime-intellect/intellect-4",
         "meta/muse-glimmer-1.5",
+        "meta/muse-glimmer-1.5:tee",
         "~google/gemini-helium-latest",
         "google/gemini-helium",
         "google/gemini-helium:batch",
