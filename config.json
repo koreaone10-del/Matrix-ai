@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "last_updated": "2026-12-31 05:35:42",
+  "last_updated": "2027-01-01 05:55:39",
   "providers": [
     {
       "id": "pollinations",
@@ -71,6 +71,7 @@
         "qwen/qwen4-35b-a3b:tee",
         "minimax/minimax-m4",
         "z-ai/glm-5.4",
+        "z-ai/glm-5.4:tee",
         "amazon/ergo-1.0",
         "amazon/ergo-1.0:batch",
         "amazon/ergo-1.0:tee",
@@ -431,8 +432,6 @@
         "openai/gpt-oss-20b",
         "openai/gpt-oss-20b:batch",
         "anthropic/claude-opus-4.1",
-        "mistralai/codestral-2508",
-        "mistralai/codestral-2508:batch",
         "qwen/qwen3-coder-30b-a3b-instruct",
         "qwen/qwen3-30b-a3b-instruct-2507",
         "qwen/qwen3-30b-a3b-instruct-2507:tee",
@@ -475,7 +474,6 @@
         "qwen/qwen-plus",
         "mistralai/mistral-small-24b-instruct-2501",
         "perplexity/sonar",
-        "microsoft/phi-4",
         "deepseek/deepseek-chat",
         "cohere/command-r7b-12-2024",
         "meta-llama/llama-3.3-70b-instruct",
