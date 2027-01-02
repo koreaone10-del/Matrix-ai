@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "last_updated": "2027-01-01 05:55:39",
+  "last_updated": "2027-01-02 05:25:18",
   "providers": [
     {
       "id": "pollinations",
@@ -38,6 +38,7 @@
         "google/lyria-3-pro-preview",
         "google/lyria-3-clip-preview",
         "openrouter/free",
+        "river/river-1-base",
         "moonshotai/kimi-k3.2-flash",
         "tencent/hy4.1-flash",
         "tencent/hy4.1-flash:tee",
@@ -167,6 +168,7 @@
         "qwen/qwen3.8-max-prime",
         "aion-labs/aion-3.5-mini",
         "aion-labs/aion-3.5",
+        "upstage/solar-mini4",
         "cohere/command-a-plus",
         "openai/gpt-6-luna-pro",
         "openai/gpt-6-luna-pro:batch",
